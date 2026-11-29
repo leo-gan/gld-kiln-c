@@ -1,5 +1,7 @@
 # gld-kiln-c
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 gld-kiln-c is a Kiln library for C. The runtime and the code generator are C.
 They do not wrap a Kiln implementation written in another language.
 
